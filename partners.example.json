@@ -1,0 +1,39 @@
+{
+  "project_terms": [
+    "Media 4 EU",
+    "Media4EU",
+    "Media for EU",
+    "Mediat për BE-në",
+    "Mediat per BE-ne",
+    "Медиумите за ЕУ",
+    "Eurothink"
+  ],
+  "partners": [
+    {
+      "canonical_name": "Instituti Ballkanik për Bashkëpunime Rajonale (BIRC)",
+      "aliases": [
+        "Instituti Ballkanik për Bashkëpunime Rajonale",
+        "BIRC",
+        "Balkan Institute for Regional Cooperation"
+      ],
+      "broad": false
+    },
+    {
+      "canonical_name": "Eurothink - Qendra për Strategji Evropiane",
+      "aliases": [
+        "Eurothink",
+        "Qendra për Strategji Evropiane",
+        "Center for European Strategies"
+      ],
+      "broad": false
+    },
+    {
+      "canonical_name": "ALDA",
+      "aliases": [
+        "ALDA",
+        "European Association for Local Democracy"
+      ],
+      "broad": true
+    }
+  ]
+}

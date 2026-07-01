@@ -1,0 +1,42 @@
+{
+  "methods_checked": [
+    "wp-json namespaces",
+    "post fields/meta",
+    "common statistics fields",
+    "public HTML markers"
+  ],
+  "rest_namespaces_found": [
+    "oembed/1.0",
+    "code-snippets/v1",
+    "sliderrevolution",
+    "wp-super-cache/v1",
+    "elementor-one/v1",
+    "pll/v1",
+    "mc4wp/v1",
+    "elementor/v1/documents",
+    "elementor/v1",
+    "elementor-ai/v1",
+    "elementor/v1/feedback",
+    "wp/v2",
+    "wp-site-health/v1",
+    "wp-block-editor/v1",
+    "wp-abilities/v1"
+  ],
+  "candidate_fields_found": [],
+  "common_field_names_checked": [
+    "views",
+    "view_count",
+    "post_views",
+    "post_views_count",
+    "views_count",
+    "pageviews",
+    "page_views",
+    "hits",
+    "visit_count",
+    "entry_views"
+  ],
+  "selected_provider": "none",
+  "selection_reason": "No verified view source discovered; WordPress core does not expose universal views.",
+  "authentication_required": false,
+  "metric_type": "unknown"
+}

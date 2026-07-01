@@ -1,0 +1,2 @@
+[console_scripts]
+wordpress-audit = wordpress_audit.cli:main

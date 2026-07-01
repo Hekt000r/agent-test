@@ -1,0 +1,13 @@
+{
+  "base_url": "https://b-irc.org",
+  "endpoint": "/wp-json/wp/v2/posts",
+  "collection_start_time": "2026-07-01T11:50:34.995032+00:00",
+  "collection_completion_time": "2026-07-01T11:50:35.941187+00:00",
+  "total_api_requests": 0,
+  "reported_wordpress_post_count": 565,
+  "reported_wordpress_page_count": 6,
+  "actual_unique_posts_collected": 565,
+  "failed_or_retried_requests": [],
+  "authentication_mode": "none",
+  "program_version": "0.1.0"
+}
